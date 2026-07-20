@@ -1,0 +1,11 @@
+Category: Machine Learning & AI
+
+Sub-Category: API Integration
+
+Idea: Recover Ktor Inference from a Damaged Docker Compose Bundle
+
+Description: The Ktor wafer-sort inference service fails because its model bundle was archived with a truncated ZIP directory and mixed deployment files. Repair the Kotlin API so `/v1/wafer/score` scans recoverable local ZIP entries, extracts only the scaler and logistic-model shards referenced by the bundled Docker Compose metadata, and returns deterministic defect-risk scores. Kotest property-style tests generate shuffled archive layouts and randomized feature vectors to verify archive recovery, endpoint invariants, and malformed-input rejection without running containers.
+
+Language: Kotlin, YAML
+
+Additional Inspiration: A Kotlin Ktor API with a broken `/v1/wafer/score` endpoint, incomplete archive-loading code, Compose metadata parsing stubs, and failing Kotest property tests is provided.
