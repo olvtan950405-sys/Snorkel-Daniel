@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Launch the release verification service. Configuration is read from the
+# environment (VERIFYD_HOST, VERIFYD_PORT, MAINTAINERS_DIR, MODEL_REMOTE,
+# LFS_STORE); see /app/docs/verify-contract.md.
+exec lua5.4 /app/src/main.lua "$@"
