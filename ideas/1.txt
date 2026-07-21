@@ -1,11 +1,11 @@
-Category: Machine Learning & AI
+Category: Security & Cryptography
 
-Sub-Category: API Integration
+Sub-Category: Tool Specific
 
-Idea: Recover Ktor Inference from a Damaged Docker Compose Bundle
+Idea: Repair a Lua Lockfile Verification Endpoint with POSIX Crypto Utilities
 
-Description: The Ktor wafer-sort inference service fails because its model bundle was archived with a truncated ZIP directory and mixed deployment files. Repair the Kotlin API so `/v1/wafer/score` scans recoverable local ZIP entries, extracts only the scaler and logistic-model shards referenced by the bundled Docker Compose metadata, and returns deterministic defect-risk scores. Kotest property-style tests generate shuffled archive layouts and randomized feature vectors to verify archive recovery, endpoint invariants, and malformed-input rejection without running containers.
+Description: A repaired `/verify-lock` endpoint rejects tampered dependency lockfiles, unresolved rebase conflicts, and mismatched Hugging Face model artifacts before a deployment can proceed. The provided Lua service is broken after a conflicted rebase in `verify_service.lua` and `deps.lock`, and it must safely drive POSIX tools such as `git`, `git-lfs`, `openssl`, and `sha256sum` without shell injection. Verification requires fetching the remote Git refs and LFS objects for `sentence-transformers/all-MiniLM-L6-v2` from Hugging Face and comparing them against the signed lockfile entries.
 
-Language: Kotlin, YAML
+Language: Lua, POSIX shell
 
-Additional Inspiration: A Kotlin Ktor API with a broken `/v1/wafer/score` endpoint, incomplete archive-loading code, Compose metadata parsing stubs, and failing Kotest property tests is provided.
+Additional Inspiration: A broken Lua HTTP verification service with conflicted rebase markers in the endpoint handler, a partially duplicated lockfile parser, an unsafe shell-command helper, maintainer public keys, and a property-style Busted test suite.
