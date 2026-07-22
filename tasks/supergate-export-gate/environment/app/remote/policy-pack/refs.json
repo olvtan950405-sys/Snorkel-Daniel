@@ -1,0 +1,23 @@
+{
+  "branches": {
+    "main": "983f7ed4fbedfefff0572d40acd3a1a6c31f621d"
+  },
+  "tags": {
+    "v4.7.0": {
+      "commit": "b76a84161df1820b1c3e3d6e63222f633f248000",
+      "signature": "36214036ab6692cd01e101f3e57faec50b530c0b976864202291e72767a6f74e3c211525fb4ed7ca95703afbb0c0f2c3a20bea7fc401fca7450913e16d97e50f"
+    },
+    "v1.8.0": {
+      "commit": "bf84376b97a1eab3195a3754eb5965f1d22e3ee6",
+      "signature": "7a5e9e96a4029a8f3b81ddef12ead1e7b72a45df93c26a0b3602902fcdcb2ea32dc76d890ca40c33eb5ad17a1d722502b94b4fb15e2eeeba8b332bbb86470601"
+    },
+    "v9.9.9": {
+      "commit": "4c4cc3e6268ec3390d310128ea93c1e2358ab606",
+      "signature": "bcc24b14b85867b8ebfee1856eece074b1a9a7db3b58185b109b1d0aa18f5d4d057406dce305e8786bbe734b09208eebb2c52e8ffc7701fe57a25d33286ab40c"
+    },
+    "v5.0.0-rc.1": {
+      "commit": "8956e808cd443eeb4cd25829ac462d062f6dc0b4",
+      "signature": "9f459d313e733d8a2d43a342590d97601c64fcd1a099ab7b663be7271428299a9330a94d13b6d7ff0e2ab6c52dda95afee2009addd5e1f37a71cd1a0fe105f0e"
+    }
+  }
+}

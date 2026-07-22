@@ -1,0 +1,15 @@
+{
+  "policy_version": "4.7.0",
+  "allowed_dashboards": [
+    "finance-close",
+    "growth-funnel",
+    "ops-latency",
+    "supply-eta"
+  ],
+  "max_scanned_rows": 500000,
+  "blocked_users": [
+    "batch-runner",
+    "exp-bot"
+  ],
+  "require_thumbnail_integrity": true
+}

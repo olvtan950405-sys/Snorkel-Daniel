@@ -1,0 +1,13 @@
+{
+  "policy_version": "1.0.0",
+  "allowed_dashboards": [
+    "finance-close",
+    "growth-funnel"
+  ],
+  "max_scanned_rows": 500000,
+  "blocked_users": [
+    "batch-runner",
+    "exp-bot"
+  ],
+  "require_thumbnail_integrity": true
+}

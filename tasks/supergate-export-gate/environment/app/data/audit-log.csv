@@ -1,0 +1,13 @@
+request_id,dashboard,requested_by,rows_scanned,thumbnail
+req-000,finance-close,alice,250000,thumb-2.thumbptr
+req-001,finance-close,bob,500000,
+req-002,finance-close,carol,499999,
+req-002,finance-close,carol,499998,
+req-002,finance-close,carol,499997,
+req-003,sales-overview,dave,10,
+req-004,finance-close,batch-runner,10,
+req-005,finance-close,erin,500001,
+req-006,finance-close,frank,10,thumb-0.thumbptr
+req-007,growth-funnel,bob,142278,thumb-3.thumbptr
+req-008,ops-latency,frank,49130,thumb-2.thumbptr
+req-009,finance-close,carol,85911,

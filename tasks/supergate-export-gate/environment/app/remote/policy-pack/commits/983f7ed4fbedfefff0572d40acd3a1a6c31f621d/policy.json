@@ -1,0 +1,16 @@
+{
+  "policy_version": "0.0.0-dev",
+  "allowed_dashboards": [
+    "finance-close",
+    "sales-overview",
+    "ops-latency",
+    "exec-weekly",
+    "growth-funnel",
+    "risk-heatmap",
+    "supply-eta",
+    "churn-watch"
+  ],
+  "max_scanned_rows": 100000000,
+  "blocked_users": [],
+  "require_thumbnail_integrity": false
+}

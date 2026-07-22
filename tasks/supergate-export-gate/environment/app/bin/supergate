@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# supergate entry point. Runs the compiled worker from /app/dist.
+set -euo pipefail
+exec node /app/dist/cli.js "$@"
