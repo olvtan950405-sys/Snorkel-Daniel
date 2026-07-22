@@ -1,0 +1,8 @@
+{"seq":1,"method":"post","path":"/api/2.0/mlflow/runs/create","headers":{"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.cGF5bG9hZA.c2ln","Content-Type":"application/json"},"body":{"experiment_id":"12","start_time":1700000000}}
+{"seq":2,"method":"post","path":"/api/2.0/mlflow/runs/set-tag","headers":{"Authorization":"Bearer abc.def.ghi"},"body":{"run_id":"a1b2","key":"db_password","value":"s3cr3t-pw"}}
+{"seq":3,"method":"post","path":"/api/2.0/preview/mlflow/runs/log-batch","headers":{"Authorization":"Bearer log-batch-token"},"body":{"run_id":"r9","metrics":[{"key":"acc","value":1,"timestamp":1700000000,"step":0}],"tags":[{"key":"user.access_token","value":"AKIAsecretvalue"},{"key":"git_commit","value":"deadbeef"}]}}
+{"seq":4,"method":"get","path":"/api/2.0/mlflow-artifacts/artifacts/models/model.pkl","query":{"X-Amz-Algorithm":"AWS4-HMAC-SHA256","X-Amz-Credential":"AKIAEXAMPLE/20231114/us-east-1/s3/aws4_request","X-Amz-Date":"20231114T000000Z","X-Amz-Signature":"abcdef1234567890","X-Amz-SignedHeaders":"host"}}
+{"seq":5,"method":"get","path":"/api/2.0/preview/mlflow-artifacts/artifacts/data/train.csv","headers":{"Authorization":"Bearer preview-tok"},"query":{"sv":"2021-06-08","sig":"Zm9vYmFyc2lnbmF0dXJl","se":"2023-11-15T00:00:00Z"}}
+{"seq":6,"method":"get","path":"/healthz","headers":{"Authorization":"Bearer health-tok"}}
+{"seq":7,"method":"get","path":"/api/2.0/mlflow/experiments/get","query":{"experiment_id":"5"},"headers":{"Content-Type":"application/json"}}
+{"seq":8,"method":"post","path":"/api/2.0/mlflow/runs/set-tag","headers":{"Authorization":"Bearer t8"},"body":{"run_id":"r8","key":"mlflow.source.name","value":"train.py"}}
