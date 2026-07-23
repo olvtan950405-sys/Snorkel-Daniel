@@ -1,0 +1,10 @@
+{"id":1,"type":"request","path":"secret/data/app/db","headers":{"X-Vault-Token":["hvs.CAFEB0BAtoken01"],"Content-Type":["application/json"]},"data":{"data":{"username":"svc-admin","password":"PLAIN-kv-pw-01"},"options":{"cas":2}}}
+{"id":2,"type":"response","path":"secret/data/app/db","headers":{"Content-Type":["application/json"]},"data":{"data":{"username":"svc-admin","password":"PLAIN-kv-pw-01"},"metadata":{"version":3,"created_time":"2024-01-02T03:04:05Z"}}}
+{"id":3,"type":"request","path":"kv/data/analytics/tokens","headers":{"X-Vault-Token":["hvs.CAFEB0BAtoken03"]},"data":{"data":{"api_token":"PLAIN-kv-alias-tok-03"}}}
+{"id":4,"type":"request","path":"auth/approle/login","data":{"role_id":"11111111-2222-3333-4444-555555555555","secret_id":"PLAIN-secretid-04"}}
+{"id":5,"type":"response","path":"auth/approle/login","auth":{"client_token":"PLAIN-clienttoken-05","accessor":"PLAIN-accessor-05b","policies":["default","app"],"lease_duration":3600}}
+{"id":6,"type":"request","path":"auth/userpass/login/svc","headers":{"X-Vault-Token":["hvs.CAFEB0BAtoken06"]},"data":{"Password":"PLAIN-userpass-pw-06","mfa_passcode":"PLAIN-passcode-06b","username":"svc"}}
+{"id":7,"type":"request","path":"transit/encrypt/orders","headers":{"X-Vault-Token":["hvs.CAFEB0BAtoken07"]},"data":{"plaintext":"PLAIN-transit-pt-07","context":"PLAIN-transit-ctx-07b"}}
+{"id":8,"type":"request","path":"crypto/decrypt/orders","headers":{"X-Vault-Wrapping-Token":["hvs.CAFEB0BAwrap08"]},"data":{"ciphertext":"vault:v1:PLAIN-transit-ct-08"}}
+{"id":9,"type":"request","path":"sys/policies/acl/app","headers":{"X-Vault-Token":["hvs.CAFEB0BAtoken09"]},"data":{"policy":"path \"secret/data/app/*\" { capabilities = [\"read\"] }"}}
+{"id":10,"type":"request","path":"identity/entity/name/app","headers":{"Authorization":["Bearer hvs.CAFEB0BAtoken10"]},"data":{"name":"app","metadata":{"team":"ml"}}}
